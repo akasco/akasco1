@@ -1,0 +1,25 @@
+/* Import Tailwind base layers */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global font */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* 🔥 Custom animation for top black bar */
+@keyframes slide {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.animate-slide {
+  display: inline-block;
+  white-space: nowrap;
+  animation: slide 15s linear infinite;
+}
