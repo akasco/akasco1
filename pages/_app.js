@@ -1,10 +1,8 @@
-import 'slick-carousel/slick/slick.css';
-import 'slick-carousel/slick/slick-theme.css';
 import '@/styles/globals.css';
-
-import { CartProvider } from './context/CartContext';   // ✅ use ../ not ./
-import { WishlistProvider } from './context/WishlistContext';
+import { CartProvider } from '../context/CartContext';
 import Layout from '../components/Layout';
+// Import WishlistProvider if you have it
+import { WishlistProvider } from '../context/WishlistContext';
 
 export default function App({ Component, pageProps }) {
   return (
